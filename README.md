@@ -23,7 +23,7 @@ There are also notebooks used as projects for the Algorithms Analysis.
 * [Generative Adversatial Network on MNIST](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/gan_mnist): Train a simple generative adversarial network on the MNIST dataset.
 * [Deep Convolutional GAN (DCGAN)](hhttps://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/dcgan-svhn): Implement a DCGAN to generate new images based on the Street View House Numbers (SVHN) dataset.
 * [Intro to TFLearn](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/intro-to-tflearn): A couple introductions to a high-level library for building neural networks.
-* [Analysis](hhttps://github.com/Pramod645/Deep-Learning-Algorithms/Note/DL-Algorithms-Analysis/face_generation): Use to analysis the algorithms and tune to get the possible results.
+* [Analysis](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/Lab): Use to analysis the algorithms and tune to get the possible results.
 
 ### Projects
 
@@ -31,7 +31,7 @@ There are also notebooks used as projects for the Algorithms Analysis.
 * [Image classification](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/image-classification): Build a convolutional neural network with TensorFlow to classify CIFAR-10 images.
 * [Text Generation](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/tv-script-generation): Train a recurrent neural network on scripts from The Simpson's (copyright Fox) to generate new scripts.
 * [Machine Translation](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/language-translation): Train a sequence to sequence network for English to French translation (on a simple dataset)
-* [Face Generation](hhttps://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/face_generation): Use a DCGAN on the CelebA dataset to generate images of novel and realistic human faces.
+* [Face Generation](https://github.com/Pramod645/Deep-Learning-Algorithms/tree/main/DL-Algorithms-Analysis/face_generation): Use a DCGAN on the CelebA dataset to generate images of novel and realistic human faces.
 
 
 ## Dependencies
